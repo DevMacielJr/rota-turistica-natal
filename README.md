@@ -140,15 +140,15 @@ Dados: © colaboradores do [OpenStreetMap](https://www.openstreetmap.org/copyrig
 
 **Em quais etapas e de que forma:**
 
-| Etapa | Como a IA foi usada | Tipo de pedido |
-|---|---|---|
-| Escolha do tema | Sugeriu ideias de projeto a partir do enunciado; o autor escolheu a rota turística. | Pedido de sugestões e de avaliação dos requisitos |
-| Código (`src/`, `scripts/`, `tests/`) | Gerou as implementações dos algoritmos, o script de exportação e os testes. | Pedido de geração de código |
-| Notebook | Gerou as análises e os gráficos. | Pedido de geração de código |
-| Página web (`docs/`) | Gerou o HTML, o CSS e o JavaScript da página interativa. | Pedido de geração de código |
-| Textos | Redigiu a primeira versão do README e das explicações. | Pedido de redação e de revisão de texto |
-| Execução | Orientou a instalação, a execução e a publicação no GitHub. | Dúvidas e correção de erros |
-| Vídeo | Não foi usada. | — |
+| Etapa | Como a IA foi usada |
+|---|---|
+| Escolha do tema | Pedi sugestões de projeto a partir do enunciado e escolhi a rota turística. |
+| Código (`src/`, `scripts/`, `tests/`) | Pedi a geração das implementações dos algoritmos, do script de exportação e dos testes. |
+| Notebook | Pedi a geração das análises e dos gráficos. |
+| Página web (`docs/`) | Pedi a geração do HTML, do CSS e do JavaScript da página interativa. |
+| Textos | Pedi a redação e a revisão do README e das explicações. |
+| Execução | Tirei dúvidas sobre instalação, execução e publicação no GitHub, e pedi ajuda para corrigir erros. |
+| Vídeo | Não foi usada. |
 
 **Como o resultado foi verificado e revisado:**
 
