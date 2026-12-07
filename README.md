@@ -140,15 +140,15 @@ Dados: © colaboradores do [OpenStreetMap](https://www.openstreetmap.org/copyrig
 
 **Em quais etapas e de que forma:**
 
-| Etapa | Uso da IA | Tipo de pedido |
+| Etapa | Como a IA foi usada | Tipo de pedido |
 |---|---|---|
-| Escolha do tema | Sugeriu cerca de 20 ideias de projeto a partir do enunciado e avaliou se duas delas cumpriam os requisitos. O autor escolheu a rota turística. | "Me dê ideias de projetos" |
-| Código Python (`src/`, `scripts/`, `tests/`) | Escreveu as implementações de Dijkstra, A\*, Kruskal, pré-ordem, 2-opt, força bruta e Held-Karp, o script de exportação e os testes automatizados. | "Monte o projeto inteiro: notebook com a análise, script que exporta o JSON, página em HTML/JS e README" |
-| Notebook | Escreveu a estrutura, o código das análises e os gráficos. | Mesmo pedido acima |
-| Página web (`docs/`) | Escreveu o HTML, o CSS e o JavaScript: mapas, animações e a tradução dos algoritmos para JavaScript. | Mesmo pedido acima |
-| Textos (README, aba "Como funciona", notebook) | Escreveu a primeira versão dos textos explicativos e preencheu este README com as informações fornecidas pelo autor. | "Me ajude a editar o README" |
-| Configuração e execução | Explicou como instalar, rodar e publicar o projeto (ambiente virtual, GitHub, GitHub Pages) e ajudou a resolver erros no PowerShell. | "Como rodo para testar?", mensagens de erro coladas |
-| Vídeo | **Não foi usada IA.** O roteiro, a fala e a gravação são do autor. | — |
+| Escolha do tema | Sugeriu ideias de projeto a partir do enunciado; o autor escolheu a rota turística. | Pedido de sugestões e de avaliação dos requisitos |
+| Código (`src/`, `scripts/`, `tests/`) | Gerou as implementações dos algoritmos, o script de exportação e os testes. | Pedido de geração de código |
+| Notebook | Gerou as análises e os gráficos. | Pedido de geração de código |
+| Página web (`docs/`) | Gerou o HTML, o CSS e o JavaScript da página interativa. | Pedido de geração de código |
+| Textos | Redigiu a primeira versão do README e das explicações. | Pedido de redação e de revisão de texto |
+| Execução | Orientou a instalação, a execução e a publicação no GitHub. | Dúvidas e correção de erros |
+| Vídeo | Não foi usada. | — |
 
 **Como o resultado foi verificado e revisado:**
 
