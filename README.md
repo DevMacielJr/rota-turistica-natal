@@ -157,8 +157,13 @@ Dados: © colaboradores do [OpenStreetMap](https://www.openstreetmap.org/copyrig
   * o `exportar.py` confere, na malha real, cada distância da matriz com o Dijkstra do NetworkX;
   * o mesmo script verifica que o A\* encontra o mesmo custo que o Dijkstra em todos os pares.
 * **Feito pelo autor:**
-  * instalou o projeto no próprio computador;
-  * gerou os dados reais de Natal com `scripts/exportar.py`;
-  * publicou o repositório no GitHub.
+  * instalou o projeto no próprio computador (Windows, ambiente virtual Python);
+  * rodou os testes (`python -m pytest tests/`): 24 passaram e 1 foi pulado porque o grafo sorteado não tinha caminho;
+  * gerou os dados reais de Natal com `scripts/exportar.py` e conferiu a saída:
+    * maior diferença para o Dijkstra do NetworkX de 0,05 m, que é só arredondamento;
+    * nenhuma violação da desigualdade triangular;
+    * A\* visitando 28,5% dos nós do Dijkstra;
+  * abriu a página localmente e testou as abas;
+  * publicou o repositório no GitHub e editou este README.
 
 O autor é responsável por todo o conteúdo entregue e sabe explicar cada parte no vídeo e na demonstração em sala.
