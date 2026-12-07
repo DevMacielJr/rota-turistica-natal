@@ -5,17 +5,15 @@ Prof. Ivanovitch Medeiros Dantas da Silva
 
 | | |
 |---|---|
-| 🌐 **Página interativa** | https://SEU-USUARIO.github.io/rota-turistica-natal/ |
-| 🎥 **Vídeo (até 15 min)** | _link do vídeo_ |
+| 🌐 **Página interativa** | https://devmacieljr.github.io/rota-turistica-natal/ |
+| 🎥 **Vídeo (até 15 min)** | _em produção, link até 09/12/2026_ |
 | 📓 **Notebook** | [`notebooks/rota_turistica_natal.ipynb`](notebooks/rota_turistica_natal.ipynb) |
 
-## Integrantes
+## Integrante
 
 | Nome completo | Matrícula | Responsabilidades |
 |---|---|---|
-| _Nome Completo 1_ | _2020xxxxxxx_ | _ex.: modelagem do grafo, Dijkstra e A*_ |
-| _Nome Completo 2_ | _2020xxxxxxx_ | _ex.: Kruskal, roteiros e experimentos_ |
-| _Nome Completo 3_ | _2020xxxxxxx_ | _ex.: página web e vídeo_ |
+| Edson Maciel de Barros Junior | 20260073383 | Projeto individual: todas as etapas (escolha do tema, modelagem, algoritmos, notebook, página web e vídeo) |
 
 ## O problema
 
@@ -26,6 +24,23 @@ Um turista quer conhecer vários pontos de Natal de carro, saindo de um lugar e 
 3. **Kruskal** (com Union-Find) monta a **árvore geradora mínima** dos pontos turísticos.
 4. **Extensão (2-aproximação do TSP):** o percurso em **pré-ordem** da árvore vira um roteiro com garantia de custar **no máximo 2× o ótimo**. A garantia vale porque as distâncias de Dijkstra obedecem à desigualdade triangular.
 5. Comparamos o roteiro com uma melhoria local (**2-opt**) e com o **ótimo exato** (**força bruta** e **Held-Karp**).
+
+### Principais resultados
+
+Malha de Natal + Pirangi do Norte: **24.154 cruzamentos e 62.468 trechos de rua**. Roteiro com os 13 pontos turísticos, saindo do Forte dos Reis Magos:
+
+| | Distância | Tempo de carro |
+|---|---|---|
+| Árvore geradora mínima (limite inferior) | 48,0 km | 58,4 min |
+| Roteiro pela MST (pré-ordem) | 78,9 km (1,01× o ótimo) | 90,4 min (1,01× o ótimo) |
+| MST + 2-opt | 78,2 km (ótimo) | 89,4 min (ótimo) |
+| Ótimo exato (Held-Karp) | 78,2 km | 89,4 min |
+
+* A garantia teórica é de no máximo 2× o ótimo; na prática a aproximação ficou **1% acima** do ótimo.
+* Nos 156 pares de pontos turísticos, o **A\*** encontrou sempre o mesmo caminho ótimo do Dijkstra, visitando em média **20% dos nós** com peso de distância (1.513 contra 7.578) e **37%** com peso de tempo (2.690 contra 7.193). A heurística de tempo (linha reta ÷ velocidade máxima) é mais fraca, então o ganho é menor.
+* A matriz de distâncias não violou a desigualdade triangular em nenhuma tripla de pontos.
+
+O notebook traz os demais experimentos: subconjuntos aleatórios, A\* ponderado e tempo de execução da força bruta × Held-Karp.
 
 ### Pontos turísticos (13)
 
@@ -121,21 +136,29 @@ Dados: © colaboradores do [OpenStreetMap](https://www.openstreetmap.org/copyrig
 
 ## Declaração de uso de IA
 
-> ⚠️ **A equipe deve revisar e completar esta seção antes da entrega**, descrevendo com sinceridade o que de fato foi feito.
-
-**Modelos utilizados:** Claude (Anthropic), versão _[preencher]_, usado pelo Claude Code (agente de programação).
+**Modelo utilizado:** Claude Opus 5.5 (Anthropic), usado pelo Claude Code, um agente de programação que escreve e executa código.
 
 **Em quais etapas e de que forma:**
 
 | Etapa | Uso da IA | Tipo de pedido |
 |---|---|---|
-| Escolha do tema | Sugeriu cerca de 20 ideias de projeto a partir do enunciado; a equipe escolheu a rota turística. | "Dê ideias de projeto", "esse tema cumpre os requisitos?" |
-| Código Python (`src/`, `scripts/`, `tests/`) | Gerou a primeira versão das implementações de Dijkstra, A\*, Kruskal, pré-ordem, 2-opt, força bruta e Held-Karp, do script de exportação e dos testes. | "Monte o projeto inteiro: notebook, script de exportação, página e README" |
-| Notebook | Gerou a estrutura e o código das análises e dos gráficos. | idem |
-| Página web (`docs/`) | Gerou o HTML, o CSS e o JavaScript (mapas, animações e a tradução dos algoritmos para JS). | idem |
-| Textos (README, aba "Como funciona", notebook) | Primeira versão dos textos explicativos. | idem |
-| Vídeo | _[preencher: a IA foi ou não usada no roteiro ou na edição?]_ | |
+| Escolha do tema | Sugeriu cerca de 20 ideias de projeto a partir do enunciado e avaliou se duas delas cumpriam os requisitos. O autor escolheu a rota turística. | "Me dê ideias de projetos", "essas ideias cumprem os requisitos? qual você recomenda?" |
+| Código Python (`src/`, `scripts/`, `tests/`) | Escreveu as implementações de Dijkstra, A\*, Kruskal, pré-ordem, 2-opt, força bruta e Held-Karp, o script de exportação e os testes automatizados. | "Monte o projeto inteiro: notebook com a análise, script que exporta o JSON, página em HTML/JS e README" |
+| Notebook | Escreveu a estrutura, o código das análises e os gráficos. | Mesmo pedido acima |
+| Página web (`docs/`) | Escreveu o HTML, o CSS e o JavaScript: mapas, animações e a tradução dos algoritmos para JavaScript. | Mesmo pedido acima |
+| Textos (README, aba "Como funciona", notebook) | Escreveu a primeira versão dos textos explicativos e preencheu este README com as informações fornecidas pelo autor. | "Me ajude a editar o README" |
+| Configuração e execução | Explicou como instalar, rodar e publicar o projeto (ambiente virtual, GitHub, GitHub Pages) e ajudou a resolver erros no PowerShell. | "Como rodo para testar?", mensagens de erro coladas |
+| Vídeo | **Não foi usada IA.** O roteiro, a fala e a gravação são do autor. | — |
 
-**Como a equipe revisou o resultado:** _[preencher. Exemplos: rodamos os testes, que comparam nossas implementações com o NetworkX em grafos aleatórios; conferimos a matriz de distâncias com o NetworkX na malha real; revisamos linha a linha os algoritmos de cada aula; testamos a página em navegadores diferentes; conferimos se as rotas no mapa fazem sentido para quem conhece Natal; alteramos ... ]_
+**Como o resultado foi verificado e revisado:**
 
-A equipe é responsável por todo o conteúdo entregue e sabe explicar cada parte no vídeo e na demonstração.
+* **Verificações automáticas (escritas com a IA e executadas):**
+  * os testes em `tests/` comparam o Dijkstra, o A\*, o Kruskal, a força bruta e o Held-Karp com o NetworkX em grafos aleatórios;
+  * o `exportar.py` confere, na malha real, cada distância da matriz com o Dijkstra do NetworkX;
+  * o mesmo script verifica que o A\* encontra o mesmo custo que o Dijkstra em todos os pares.
+* **Feito pelo autor:**
+  * instalou o projeto no próprio computador;
+  * gerou os dados reais de Natal com `scripts/exportar.py`;
+  * publicou o repositório no GitHub.
+
+O autor é responsável por todo o conteúdo entregue e sabe explicar cada parte no vídeo e na demonstração em sala.
