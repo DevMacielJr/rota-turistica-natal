@@ -142,7 +142,7 @@ Dados: © colaboradores do [OpenStreetMap](https://www.openstreetmap.org/copyrig
 
 | Etapa | Uso da IA | Tipo de pedido |
 |---|---|---|
-| Escolha do tema | Sugeriu cerca de 20 ideias de projeto a partir do enunciado e avaliou se duas delas cumpriam os requisitos. O autor escolheu a rota turística. | "Me dê ideias de projetos", "essas ideias cumprem os requisitos? qual você recomenda?" |
+| Escolha do tema | Sugeriu cerca de 20 ideias de projeto a partir do enunciado e avaliou se duas delas cumpriam os requisitos. O autor escolheu a rota turística. | "Me dê ideias de projetos" |
 | Código Python (`src/`, `scripts/`, `tests/`) | Escreveu as implementações de Dijkstra, A\*, Kruskal, pré-ordem, 2-opt, força bruta e Held-Karp, o script de exportação e os testes automatizados. | "Monte o projeto inteiro: notebook com a análise, script que exporta o JSON, página em HTML/JS e README" |
 | Notebook | Escreveu a estrutura, o código das análises e os gráficos. | Mesmo pedido acima |
 | Página web (`docs/`) | Escreveu o HTML, o CSS e o JavaScript: mapas, animações e a tradução dos algoritmos para JavaScript. | Mesmo pedido acima |
